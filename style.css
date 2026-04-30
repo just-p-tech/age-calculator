@@ -1,0 +1,37 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  text-align: center;
+  background: #f4f4f4;
+}
+
+nav {
+  background: black;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: lime;
+}
+
+.container {
+  margin-top: 50px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+}
